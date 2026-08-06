@@ -70,7 +70,7 @@ menu > ul > li > a:hover{
 }
 
 main{
-    width: 90vw;
+    min-width: 90vw;
     background-color: white;
     color: black;
     margin: auto;
@@ -80,7 +80,7 @@ main{
 }
 
 div{
-    padding-bottom: 20px;
+    padding: 20px 0px;
 }
 
 div > h6{
@@ -88,15 +88,16 @@ div > h6{
 }
 
 div > h2{
-    font-size: 1em;
     line-height: 1;
     margin: 10px 0px;
+    font-size: 1em;
 }
 
 div > p{
     text-align: justify;
     margin: 10px 0px;
-    text-indent: 30px;
+    text-indent: 20px;
+    font-size: 1em;
 }
 
 img{
@@ -132,8 +133,16 @@ button{
 }
 
 div.card{
-    box-shadow: 3px 3px 3px #4a81f8;
+    box-shadow: 6px 3px 3px 3px var(--color-card);
     margin-bottom: 20px;
     border-radius: 10px;
     padding: 10px;
+}
+
+footer{
+    margin-top: 20px;
+    padding: 15px;
+    background-color: var(--color-card);
+    text-align: center;
+    font-size: 13px;
 }
