@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevNews | Home</title>
-    
+
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,15 +13,17 @@
     <link rel="stylesheet" href="styles/mobile.css">
     <link rel="stylesheet" href="styles/media-queries.css">
 </head>
-<body>
+<body onresize="changedSize()">
     <header>
         <h1>DevNews</h1>
-        <span class="material-symbols-outlined">menu</span>
-        <menu>
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Noticias</a></li>
-            <li><a href="#">Cursos</a></li>
-            <li><a href="#">Contato</a></li>
+        <span class="material-symbols-outlined" id="burguer" onclick="clickMenu()">menu</span>
+        <menu id="items">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Noticias</a></li>
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
         </menu>
     </header>
     <main>
@@ -97,7 +99,7 @@
             </div>
 
             <div>
-                <img src="imagens/noticia-principal.jpg" alt="">
+                <img src="imagens/card6.jpg" alt="">
                 <span>Mercado de tecnologia</span>
                 <h2>
                    Mercado de tecnologia em constante evolução
@@ -109,5 +111,24 @@
             </div>
         </section>
     </main>
+    <script>
+        function clickMenu(){
+            if(items.style.display == "block"){
+                items.style.display = "none"
+                burguer.textContent = "menu"
+            }else{
+                items.style.display = "block"
+                burguer.textContent = "close"
+            }
+        }
+
+        function changedSize(){
+            if(window.innerWidth >= 768){
+                items.style.display = "block"
+            } else {
+                items.style.display = "none"
+            }
+        }
+    </script>
 </body>
 </html>
