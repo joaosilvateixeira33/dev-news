@@ -14,15 +14,14 @@
     box-sizing: border-box;
 }
 
-body {
+html, body {
     font-family: "Inter", Arial, sans-serif;
     background-color: var(--color-background);
     color: var(--color-text);
 }
 
 h1,
-h2,
-h3 {
+h2{
     font-family: "Poppins", sans-serif;
 }
 
@@ -31,7 +30,7 @@ header{
 }
 
 header > h1{
-    padding: 10px;
+    padding: 20px;
     text-align: center;
 }
 
@@ -68,4 +67,73 @@ menu > ul > li > a {
 
 menu > ul > li > a:hover{
     background-color: #4a81f8;
+}
+
+main{
+    width: 90vw;
+    background-color: white;
+    color: black;
+    margin: auto;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+div{
+    padding-bottom: 20px;
+}
+
+div > h6{
+    color: #878e96;
+}
+
+div > h2{
+    font-size: 1em;
+    line-height: 1;
+    margin: 10px 0px;
+}
+
+div > p{
+    text-align: justify;
+    margin: 10px 0px;
+    text-indent: 30px;
+}
+
+img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.tag-container{
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.tag{
+    background-color: var(--color-emphasys);
+    padding: 5px;
+    border-radius: 5px;
+    color: var(--color-text);
+}
+
+section{
+    margin-top: 50px;
+}
+
+button{
+    padding: 5px;
+    background-color: var(--color-secundary);
+    color: var(--color-text);
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+div.card{
+    box-shadow: 3px 3px 3px #4a81f8;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 10px;
 }
