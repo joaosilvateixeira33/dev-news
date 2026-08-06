@@ -70,7 +70,7 @@ menu > ul > li > a:hover{
 }
 
 main{
-    min-width: 90vw;
+    max-width: 90vw;
     background-color: white;
     color: black;
     margin: auto;
